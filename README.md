@@ -4,8 +4,8 @@
 
 ⭐ Hi! I'm a **Senior Frontend Developer & Team Lead** at Softvence (Betopia Group), building production-ready web applications for international clients across Fintech, SaaS, PropTech, and EdTech.
 
-- 🌍 Based in **Rajshahi, Bangladesh**
-- 💼 **1.5+ years** · **80+ projects** · **70+ international clients**
+- 🌍 Based in **Dhaka, Bangladesh**
+- 💼 **4+ years** · **80+ projects** · **70+ international clients**
 - 🖥️ Live projects: [Experto Live](https://experto.live) · [Innoclix MM](https://mm.innoclix.de)
 - ✉️ Contact me at [rashadstack@gmail.com](mailto:rashadstack@gmail.com)
 - 🤖 Working with **LangChain · LangGraph · RAG · Agentic AI**
